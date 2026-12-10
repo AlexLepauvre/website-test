@@ -5,13 +5,13 @@
  */
 
 body {
-    overflow-x: hidden;
+    overflow-x: hidden;fd1b563ff
     font-family: "Roboto Slab","Helvetica Neue",Helvetica,Arial,sans-serif;
     color: #{{ site.data.template.color.secondary-dark }};
 }
 
 .text-muted {
-    color: #{{ site.data.template.color.muted }};
+    color: #fff;
 }
 
 .text-primary {
@@ -36,7 +36,7 @@ a.active {
 }
 
 a {
-    color: #{{ site.data.template.color.primary }};
+    color: #fff};
 }
 
 a:hover,
@@ -62,11 +62,11 @@ h6 {
 }
 
 .bg-light-gray {
-    background-color: #557b4a;
+    background-color: #{{ site.data.template.color.secondary }};
 }
 
 .bg-darkest-gray {
-    background-color: #a8904a;
+    background-color: #{{ site.data.template.color.primary }};
 }
 
 .btn-primary {
@@ -332,16 +332,45 @@ section h2.section-heading {
     margin-top: 0;
     margin-bottom: 15px;
     font-size: 40px;
+    color: #fff;
+}
+
+section h2.section-subheading {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-family: {{ site.data.template.font.secondary }};
+    font-size: 32px;
+    font-style: italic;
+    font-weight: 400;
+    color: #fff;
+}
+
+section h3.section-heading {
+    margin-bottom: 15px;
+    text-transform: none;
+    font-size: 32px;
+    font-weight: 400;
+    color: #fff;
 }
 
 section h3.section-subheading {
-    margin-bottom: 75px;
+    margin-bottom: 15px;
     text-transform: none;
     font-family: {{ site.data.template.font.secondary }};
     font-size: 16px;
     font-style: italic;
     font-weight: 400;
+    color: #fff;
 }
+
+p {
+    font-family: {{ site.data.template.font.secondary }};
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 400;
+    color: #fff;
+}
+
 
 @media(min-width:768px) {
     section {
@@ -766,6 +795,12 @@ ul.social-buttons li a:active {
     background-color: #{{ site.data.template.color.primary }};
 }
 
+ul {
+    color: #fff;
+    text-align: center;
+    justify-content: center;
+}
+
 .btn:focus,
 .btn:active,
 .btn.active,
@@ -868,10 +903,11 @@ body {
 .maps {
     max-width: 1200px;      /* caps size on large screens */
     margin: 0 auto;        /* centers the container */
+    margin-bottom: 30px;
 }
 .maps iframe {
     width: 100%;           /* fills the container */
-    aspect-ratio: 4 / 3;   /* or 16 / 9 for a wider map */
+    aspect-ratio: 16 / 9;   /* or 16 / 9 for a wider map */
     height: auto;
     display: block;
     border: 0;
