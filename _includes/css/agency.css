@@ -68,6 +68,8 @@ h6 {
 .bg-darkest-gray {
     background-color: #{{ site.data.template.color.primary }};
 }
+.backg1{
+    background-color: #dadada;}
 
 .btn-primary {
     border-color: #{{ site.data.template.color.primary }};
@@ -796,9 +798,13 @@ ul.social-buttons li a:active {
 }
 
 ul {
+    display: table;
+    margin: 0 auto;
     color: #fff;
-    text-align: center;
-    justify-content: center;
+}
+a {
+    color: #1a0eb8;
+    text-decoration: underline
 }
 
 .btn:focus,
