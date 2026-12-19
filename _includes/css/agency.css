@@ -331,23 +331,25 @@ section {
 }
 
 section h2.section-heading {
-    margin-top: 0;
+    margin-top: 5px;
     margin-bottom: 15px;
     font-size: clamp(20px, 5vw, 40px);
     color: #fff;
 }
 
 section h2.section-subheading {
+    margin-top: 5px;
     margin-bottom: 15px;
     text-transform: none;
     font-family: {{ site.data.template.font.secondary }};
     font-size: clamp(18px, 5vw, 32px);
     font-style: italic;
-    font-weight: 400;
+    font-weight: 200;
     color: #fff;
 }
 
 section h3.section-heading {
+    margin-top: 5px;
     margin-bottom: 15px;
     text-transform: none;
     font-size: clamp(18px, 5vw, 32px);
@@ -356,12 +358,13 @@ section h3.section-heading {
 }
 
 section h3.section-subheading {
+    margin-top: 5px;
     margin-bottom: 15px;
     text-transform: none;
     font-family: {{ site.data.template.font.secondary }};
-    font-size: clamp(12px, 5vw, 28px);
+    font-size: clamp(12px, 5vw, 22px);
     font-style: italic;
-    font-weight: 400;
+    font-weight: 200;
     color: #fff;
 }
 
