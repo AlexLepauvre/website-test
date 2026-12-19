@@ -351,9 +351,7 @@ section h2.section-subheading {
 section h3.section-heading {
     margin-top: 5px;
     margin-bottom: 15px;
-    text-transform: none;
-    font-size: clamp(18px, 5vw, 32px);
-    font-weight: 400;
+    font-size: clamp(16px, 5vw, 28px);
     color: #fff;
 }
 
@@ -366,6 +364,26 @@ section h3.section-subheading {
     font-style: italic;
     font-weight: 200;
     color: #fff;
+}
+
+.info-card {
+    background-color: rgba(255, 255, 255, 0.01); /* bright, semi-transparent */
+    border: 0px solid rgba(255, 255, 255, 0.25); /* discrete frame */
+    border-radius: 4px;                          /* optional, softer look */
+    margin: 5px;
+    padding: 10px;
+    height: 100%;                                /* equal height in a row */
+    box-sizing: border-box;
+}
+
+.info-card2 {
+    background-color: rgba(255, 255, 255, 0.12); /* bright, semi-transparent */
+    border: 0px solid rgba(255, 255, 255, 0.25); /* discrete frame */
+    border-radius: 4px;                          /* optional, softer look */
+    margin: 5px;
+    padding: 10px;
+    height: 100%;                                /* equal height in a row */
+    box-sizing: border-box;
 }
 
 p {
